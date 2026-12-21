@@ -268,6 +268,20 @@
   .wrap{width:100%}
   .topbar,.sticky-cta{max-width:100vw}
   .plans{width:100%}
+
+  /* planos empilhados no celular */
+  @media(max-width:640px){
+    .plans{grid-template-columns:1fr;gap:26px;max-width:480px;margin-left:auto;margin-right:auto}
+    .plan{padding:26px 22px}
+    .plan .cover{display:block;max-height:190px}
+    .plan h3{font-size:1.25rem}
+    .plan .for{font-size:.92rem}
+    .price{font-size:2.1rem}
+    .plan ul{font-size:.95rem;gap:10px}
+    .plan .btn{font-size:1rem;padding:16px 10px}
+    .plan .secure{font-size:.82rem}
+    .plan .tag{font-size:.72rem;padding:7px 14px;top:-15px}
+  }
 </style>
 </head>
 <body>
